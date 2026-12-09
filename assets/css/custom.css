@@ -1,0 +1,103 @@
+header{
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+    background: white;
+    margin-block-start: -20px!important;
+    box-shadow: 0px 3px 10px 0px #005a8712;
+}
+main{
+    margin-top: var(--wp--preset--spacing--40);
+}
+h2.title-line::after,
+h3.title-line::after {
+	content: "";
+	display: block;
+	width: 56px;
+	height: 3px;
+	margin-top: 0.75rem;
+	border-radius: 2px;
+	background: var( --wp--preset--color--accent, #8FC9F4 );
+}
+
+nav .current-menu-item{}
+nav .current-menu-item span::after{
+    content: "";
+    display: block;
+    width: 120%;
+    height: 4px;
+    bottom: -0.65rem;
+    border-radius: 6px;
+    background: var(--wp--preset--color--accent, #8FC9F4);
+    position: absolute;
+    left: -10%;
+}
+.footer_nav a{
+    text-decoration: none;
+}
+.sleep_slogan{
+    position: absolute;
+    z-index: 99;
+    bottom: 15rem;
+    right: 15rem;
+    transform: rotate(14deg);
+    filter: drop-shadow(1px 1px 6px #ffffffE9);
+}
+.pricing_sticker_pop{
+    border-radius: 999px;
+        width: 90px;
+        height: 90px;
+        position: absolute;
+        top: -30px;
+        right: -20px;
+        box-shadow: 2px -4px 8px 2px #1f1f314f;
+        transform: rotate(21deg);
+}
+
+.sf2k27_faq{}
+.sf2k27_faq .wp-block-details p{
+    padding: 10px 0 20px 0;
+}
+
+/* FAQ accordion */
+.wp-block-details {
+    border: 1px solid #8fc9f42b;
+    border-radius: 12px;
+    background: linear-gradient(#8fc9f40f, #1a639517);
+	margin-bottom: 0.75rem;
+	overflow: hidden;
+}
+
+.wp-block-details summary {
+	padding: 1rem 1.25rem;
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+}
+
+.wp-block-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details summary::after {
+	content: "";
+	flex-shrink: 0;
+	width: 10px;
+	height: 10px;
+	border-right: 2px solid var( --wp--preset--color--primary-dark, #1A6395 );
+	border-bottom: 2px solid var( --wp--preset--color--primary-dark, #1A6395 );
+	transform: rotate( 45deg );
+	transition: transform 0.2s ease;
+}
+
+.wp-block-details[open] summary::after {
+	transform: rotate( 225deg );
+}
+
+.wp-block-details > :not( summary ) {
+	margin: 0 1.25rem 1rem;
+}

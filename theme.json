@@ -1,0 +1,474 @@
+{
+    "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+    "version": 3,
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "palette": [
+                {
+                    "color": "#FFFFFF",
+                    "name": "Base",
+                    "slug": "base"
+                },
+                {
+                    "color": "#EAF4FC",
+                    "name": "Surface",
+                    "slug": "surface"
+                },
+                {
+                    "color": "#12365A",
+                    "name": "Contrast",
+                    "slug": "contrast"
+                },
+                {
+                    "color": "#2E87C8",
+                    "name": "Primary",
+                    "slug": "primary"
+                },
+                {
+                    "color": "#1A6395",
+                    "name": "Primary Dark",
+                    "slug": "primary-dark"
+                },
+                {
+                    "color": "#8FC9F4",
+                    "name": "Accent",
+                    "slug": "accent"
+                },
+                {
+                    "color": "#0F2A4A",
+                    "name": "Night",
+                    "slug": "night"
+                },
+                {
+                    "color": "#2d87c8",
+                    "name": "MainBlue",
+                    "slug": "custom-main-blue"
+                },
+                {
+                    "color": "#8fc9f4",
+                    "name": "LightBlue",
+                    "slug": "custom-light-blue"
+                },
+                {
+                    "color": "#1a6ea0",
+                    "name": "TeakDark",
+                    "slug": "custom-teak-dark"
+                },
+                {
+                    "color": "#b2dfd3",
+                    "name": "TeakLight",
+                    "slug": "custom-teak-light"
+                },
+                {
+                    "color": "#f0e1c8",
+                    "name": "Beige",
+                    "slug": "custom-beige"
+                },
+                {
+                    "color": "#ee7a4f",
+                    "name": "HighOrange",
+                    "slug": "custom-high-orange"
+                },
+                {
+                    "color": "#62be52",
+                    "name": "HighGreen",
+                    "slug": "custom-high-green"
+                }
+            ]
+        },
+        "layout": {
+            "contentSize": "1080px",
+            "wideSize": "1440px"
+        },
+        "spacing": {
+            "spacingSizes": [
+                {
+                    "name": "XX-Small",
+                    "size": "1.25rem",
+                    "slug": "20"
+                },
+                {
+                    "name": "X-Small",
+                    "size": "1.875rem",
+                    "slug": "30"
+                },
+                {
+                    "name": "Small",
+                    "size": "2.5rem",
+                    "slug": "40"
+                },
+                {
+                    "name": "Medium",
+                    "size": "3.75rem",
+                    "slug": "50"
+                },
+                {
+                    "name": "Large",
+                    "size": "5rem",
+                    "slug": "60"
+                },
+                {
+                    "name": "X-Large",
+                    "size": "7.5rem",
+                    "slug": "70"
+                },
+                {
+                    "name": "XX-Large",
+                    "size": "10rem",
+                    "slug": "80"
+                }
+            ],
+            "units": [
+                "%",
+                "px",
+                "em",
+                "rem",
+                "vh",
+                "vw"
+            ]
+        },
+        "typography": {
+            "fluid": true,
+            "fontFamilies": [
+                {
+                    "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif",
+                    "name": "System Font",
+                    "slug": "system-font"
+                },
+                {
+                    "name": "Satoshi",
+                    "slug": "satoshi",
+                    "fontFamily": "Satoshi",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Satoshi",
+                            "fontStyle": "normal",
+                            "fontWeight": "300",
+                            "src": [
+                                "file:./assets/fonts/satoshi/satoshi-300-normal.otf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Satoshi",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/satoshi/satoshi-400-normal.otf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Satoshi",
+                            "fontStyle": "normal",
+                            "fontWeight": "700",
+                            "src": [
+                                "file:./assets/fonts/satoshi/satoshi-700-normal.otf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Satoshi",
+                            "fontStyle": "normal",
+                            "fontWeight": "900",
+                            "src": [
+                                "file:./assets/fonts/satoshi/satoshi-900-normal.otf"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Geist",
+                    "slug": "geist",
+                    "fontFamily": "Geist",
+                    "fontFace": [
+                        {
+                            "fontFamily": "Geist",
+                            "fontStyle": "normal",
+                            "fontWeight": "300",
+                            "src": [
+                                "file:./assets/fonts/geist/geist-300-normal.ttf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Geist",
+                            "fontStyle": "normal",
+                            "fontWeight": "500",
+                            "src": [
+                                "file:./assets/fonts/geist/geist-500-normal.ttf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Geist",
+                            "fontStyle": "normal",
+                            "fontWeight": "900",
+                            "src": [
+                                "file:./assets/fonts/geist/geist-900-normal.ttf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "Geist",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/geist/geist-400-normal.ttf"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "name": "Geist Mono",
+                    "slug": "geist-mono",
+                    "fontFamily": "\"Geist Mono\"",
+                    "fontFace": [
+                        {
+                            "fontFamily": "\"Geist Mono\"",
+                            "fontStyle": "normal",
+                            "fontWeight": "300",
+                            "src": [
+                                "file:./assets/fonts/geist-mono/geist-mono-300-normal.ttf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "\"Geist Mono\"",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/geist-mono/geist-mono-400-normal.ttf"
+                            ]
+                        },
+                        {
+                            "fontFamily": "\"Geist Mono\"",
+                            "fontStyle": "normal",
+                            "fontWeight": "700",
+                            "src": [
+                                "file:./assets/fonts/geist-mono/geist-mono-700-normal.ttf"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "fontSizes": [
+                {
+                    "name": "XX-Large",
+                    "size": "2.25rem",
+                    "slug": "xx-large"
+                },
+                {
+                    "name": "XXX-Large",
+                    "size": "3rem",
+                    "slug": "xxx-large"
+                },
+                {
+                    "fluid": true,
+                    "name": "Description",
+                    "size": "16px",
+                    "slug": "custom-1"
+                }
+            ]
+        },
+        "useRootPaddingAwareAlignments": true
+    },
+    "styles": {
+        "blocks": {
+            "core/button": {
+                "border": {
+                    "bottom": {
+                        "color": "#d6542494",
+                        "style": "solid",
+                        "width": "1px"
+                    },
+                    "left": {
+                        "color": "#d6542494",
+                        "style": "solid",
+                        "width": "1px"
+                    },
+                    "right": {
+                        "color": "#d6542494",
+                        "style": "solid",
+                        "width": "1px"
+                    },
+                    "top": {
+                        "color": "#d6542494",
+                        "style": "solid",
+                        "width": "1px"
+                    }
+                },
+                "color": {
+                    "text": "var(--wp--preset--color--base)"
+                },
+                "elements": {
+                    "link": {
+                        "color": {
+                            "text": "var(--wp--preset--color--base)"
+                        }
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--satoshi)",
+                    "fontSize": "var(--wp--preset--font-size--medium)",
+                    "fontStyle": "normal",
+                    "fontWeight": "700",
+                    "letterSpacing": "0.7px",
+                    "textTransform": "capitalize"
+                },
+                "variations": {
+                    "outline": {
+                        ":hover": {
+                            "spacing": {
+                                "padding": {
+                                    "left": "1.33em",
+                                    "right": "1.33em"
+                                }
+                            },
+                            "typography": {
+                                "fontStyle": "normal",
+                                "fontWeight": "700"
+                            }
+                        },
+                        "border": {
+                            "bottom": {
+                                "color": "var(--wp--preset--color--contrast)",
+                                "style": "solid",
+                                "width": "2px"
+                            },
+                            "color": null,
+                            "left": {
+                                "color": "var(--wp--preset--color--contrast)",
+                                "style": "solid",
+                                "width": "2px"
+                            },
+                            "right": {
+                                "color": "var(--wp--preset--color--contrast)",
+                                "style": "solid",
+                                "width": "2px"
+                            },
+                            "style": null,
+                            "top": {
+                                "color": "var(--wp--preset--color--contrast)",
+                                "style": "solid",
+                                "width": "2px"
+                            },
+                            "width": null
+                        },
+                        "color": {
+                            "text": "var(--wp--preset--color--contrast)"
+                        },
+                        "spacing": {
+                            "padding": {
+                                "bottom": "0.667em",
+                                "left": "1.33em",
+                                "right": "1.33em",
+                                "top": "0.667em"
+                            }
+                        },
+                        "typography": {
+                            "fontFamily": "var(--wp--preset--font-family--satoshi)",
+                            "fontStyle": "normal",
+                            "fontWeight": "400"
+                        }
+                    }
+                }
+            }
+        },
+        "color": {
+            "background": "var(--wp--preset--color--base)",
+            "text": "var(--wp--preset--color--contrast)"
+        },
+        "elements": {
+            "button": {
+                ":focus-visible": {
+                    "outline": {
+                        "color": "var(--wp--preset--color--primary)",
+                        "offset": "3px",
+                        "style": "solid",
+                        "width": "3px"
+                    }
+                },
+                "border": {
+                    "color": "var(--wp--preset--color--primary-dark)",
+                    "radius": "14px",
+                    "style": "solid",
+                    "width": "1px"
+                },
+                "color": {
+                    "background": "var(--wp--preset--color--custom-high-orange)",
+                    "text": "var(--wp--preset--color--black)"
+                },
+                "spacing": {
+                    "padding": {
+                        "bottom": "var(--wp--preset--spacing--20)",
+                        "left": "var(--wp--preset--spacing--30)",
+                        "right": "var(--wp--preset--spacing--30)",
+                        "top": "var(--wp--preset--spacing--20)"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--satoshi)",
+                    "fontWeight": "300"
+                }
+            },
+            "caption": {
+                "color": {
+                    "text": "var(--wp--preset--color--cyan-bluish-gray)"
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--geist-mono)",
+                    "fontSize": "var(--wp--preset--font-size--medium)",
+                    "fontStyle": "normal",
+                    "fontWeight": "400"
+                }
+            },
+            "heading": {
+                "color": {
+                    "text": "var(--wp--preset--color--custom-main-blue)"
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--satoshi)"
+                }
+            },
+            "link": {
+                ":focus-visible": {
+                    "outline": {
+                        "color": "var(--wp--preset--color--primary)",
+                        "offset": "3px",
+                        "style": "solid",
+                        "width": "3px"
+                    }
+                },
+                ":hover": {
+                    "color": {
+                        "text": "var(--wp--preset--color--custom-high-green)"
+                    }
+                },
+                "color": {
+                    "text": "var(--wp--preset--color--custom-high-orange)"
+                },
+                "typography": {
+                    "fontFamily": "var(--wp--preset--font-family--geist)"
+                }
+            }
+        },
+        "spacing": {
+            "blockGap": "var(--wp--preset--spacing--40)",
+            "padding": {
+                "bottom": "0px",
+                "left": "0px",
+                "right": "0px",
+                "top": "0px"
+            }
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--geist)",
+            "fontSize": "var(--wp--preset--font-size--medium)"
+        }
+    },
+    "templateParts": [
+        {
+            "area": "header",
+            "name": "header"
+        },
+        {
+            "area": "footer",
+            "name": "footer"
+        }
+    ]
+}

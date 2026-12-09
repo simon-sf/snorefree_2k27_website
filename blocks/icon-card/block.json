@@ -1,0 +1,15 @@
+{
+	"apiVersion": 3,
+	"name": "sf2k27/icon-card",
+	"title": "Icon Card",
+	"category": "sf2k27",
+	"icon": "star-filled",
+	"description": "A card with an icon, title and short description.",
+	"textdomain": "sf_2k27",
+	"attributes": {
+		"icon": { "type": "string", "default": "moon" },
+		"heading": { "type": "string", "default": "Title" },
+		"body": { "type": "string", "default": "Description" }
+	},
+	"render": "file:./render.php"
+}

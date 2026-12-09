@@ -1,0 +1,29 @@
+/* Icon Card block */
+.sf2k27-icon-card {
+	display: flex;
+	align-items: center;
+	gap: 1.25rem;
+	background: #fafdff;
+	border: 1px solid #dbefff;
+	border-radius: 14px;
+	padding: 1.5rem;
+}
+
+.sf2k27-icon-card__icon {
+	flex-shrink: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba( 143, 201, 244, 0.43 );
+	border-radius: 999px;
+	padding: 0.71rem;
+	color: #2d87c8;
+}
+
+.sf2k27-icon-card__text h3 {
+	margin: 0 0 0.35rem;
+}
+
+.sf2k27-icon-card__text p {
+	margin: 0;
+}
